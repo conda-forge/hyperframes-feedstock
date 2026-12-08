@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.19"
+  version: "0.10.21"
 
 package:
   name: hyperframes
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://registry.npmjs.org/hyperframes/-/hyperframes-${{ version }}.tgz
-    sha256: b04be26bf1eca1ea3981d02fbc84101ffeceb1cf30302162ba023b1543f7248a
+    sha256: eec096a24ae04cf86aacd5a9e4547f91bb34117654b5e03b0779c8af024ad135
 
 build:
   number: 0
